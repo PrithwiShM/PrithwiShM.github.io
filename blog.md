@@ -6,6 +6,13 @@ permalink: /blogs/
 
 # Blog
 
+## Tech and AI selloff 2026
+
+- **[Coming soon]**
+
+## Computing power and need of Quantum Safety
+
+- **[Coming soon]**
   
 ## Market making Insights
 
